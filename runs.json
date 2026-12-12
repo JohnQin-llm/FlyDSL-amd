@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-11T23:28:32Z",
+ "updated": "2026-12-12T14:46:59Z",
  "repo": "JohnQin-llm/FlyDSL-amd",
  "runs": [
   {
@@ -89,7 +89,7 @@
    "conclusion": "failure",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30375965347",
    "created_at": "2026-07-28T15:58:08Z",
-   "updated_at": "2026-07-28T15:58:59Z",
+   "updated_at": "2026-12-12T08:20:42Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -104,7 +104,7 @@
    "conclusion": "failure",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30375537769",
    "created_at": "2026-07-28T15:52:56Z",
-   "updated_at": "2026-07-28T15:53:52Z",
+   "updated_at": "2026-12-12T08:19:50Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -119,7 +119,7 @@
    "conclusion": "cancelled",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30305172521",
    "created_at": "2026-07-27T21:02:41Z",
-   "updated_at": "2026-07-28T15:58:10Z",
+   "updated_at": "2026-12-12T08:20:34Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -134,7 +134,7 @@
    "conclusion": "cancelled",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30304388844",
    "created_at": "2026-07-27T20:51:47Z",
-   "updated_at": "2026-07-28T20:52:38Z",
+   "updated_at": "2026-12-12T09:13:12Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -149,7 +149,7 @@
    "conclusion": "cancelled",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30300358991",
    "created_at": "2026-07-27T19:55:18Z",
-   "updated_at": "2026-07-27T21:02:43Z",
+   "updated_at": "2026-12-12T05:49:40Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -164,7 +164,7 @@
    "conclusion": "cancelled",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30299872439",
    "created_at": "2026-07-27T19:48:41Z",
-   "updated_at": "2026-07-28T19:49:27Z",
+   "updated_at": "2026-12-12T09:01:48Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -179,7 +179,7 @@
    "conclusion": "cancelled",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30295578419",
    "created_at": "2026-07-27T18:50:32Z",
-   "updated_at": "2026-07-27T19:48:43Z",
+   "updated_at": "2026-12-12T05:37:57Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -194,7 +194,7 @@
    "conclusion": "cancelled",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30295536185",
    "created_at": "2026-07-27T18:49:58Z",
-   "updated_at": "2026-07-27T18:50:49Z",
+   "updated_at": "2026-12-12T05:27:14Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -209,7 +209,7 @@
    "conclusion": "failure",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30137290875",
    "created_at": "2026-07-25T00:52:32Z",
-   "updated_at": "2026-07-25T00:53:20Z",
+   "updated_at": "2026-12-11T23:58:33Z",
    "actor": "JohnQin-llm",
    "jobs": []
   },
@@ -224,7 +224,7 @@
    "conclusion": "cancelled",
    "url": "https://github.com/JohnQin-llm/FlyDSL-amd/actions/runs/30136202193",
    "created_at": "2026-07-25T00:24:22Z",
-   "updated_at": "2026-07-25T00:52:34Z",
+   "updated_at": "2026-12-11T23:58:29Z",
    "actor": "JohnQin-llm",
    "jobs": []
   }
